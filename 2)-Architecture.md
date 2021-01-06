@@ -19,7 +19,7 @@ The list of scenario steps is simply defined as the argument of the @SuiteClasse
 
 Scenario execution is controlled by a specific object (ScenarioExecution) to allow user to start and end it at any convenient point (useful to resume it when unexpected failure occurs).
 
-## DAT/Config
+## Data/Config
 
 Scenario data is controlled by a specific object (ScenarioData) to allow user to specify any typical data to be used during the scenario execution. of course, at this abstract level, no specific data is defined.
 
