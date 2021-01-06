@@ -4,4 +4,4 @@ Selenium Page Object Testing (aka SPOT) is a framework dedicated to Web UI test 
 
 Here pages one can read to explore the framework documentation:
 
-* [Introduction](wiki/Introduction).
+* [Introduction](wiki/Introduction)
