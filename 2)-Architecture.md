@@ -93,13 +93,13 @@ Configuration objects are also refined at this framework level, typically to acc
     ToolsQaTopology: Class to manage the Topology for <b>ToolsQA</b> pages
 
  
-# Scenarios
+# Scenarios _layer_
 
 This level is the concrete level for any scenario.
 
 ## ToolsQa samples scenarios
 
-This scenario has been implemented to demo the framework usefulness while writing new test scenarios. It's defined in `spot-samples-scenarios`Maven project.
+This scenario has been implemented to demo the framework usefulness while writing new test scenarios. It's defined in `spot-samples-scenarios` Maven project.
 
 It defines a basic scenario skeleton (SampleToolsQaScenario) with 2 steps and its associated classes:
 
