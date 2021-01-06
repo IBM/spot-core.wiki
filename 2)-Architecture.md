@@ -38,28 +38,31 @@ The framework also provides a model which implements WebDriver and WebElement Se
 - WebPage: Class to manage a web page currently displayed in the browser
 - WebPageElement: Class to manage a web element used in a web page
   + WebElementWrapper: Class to manage a web element wrapped in a page element
-    + SpotAbstractTableElement: Class to manage common code for 'table' web element
-      + SpotAbstractGridElement: Class to handle common code for web element with <code>table</code> tag name
- * using grid specifications.
+    + SpotAbstractTableElement: Class to manage common code for `table` web element
+      + SpotAbstractGridElement: Class to handle common code for web element with `table` tag name and using grid specifications
+      + SpotSimpleTableElement: Class to handle simple web element with `table` tag name
     + SpotAbstractWindowElement: Class to manage common code for web element matching a window opened in web page
+      + SpotAbstractDialog: Class to manage common code for web element matching a dialog opened in web page
+        + SpotConfirmationDialog: Class to manage simple confirmation dialog that contains two buttons
+        + SpotAbstractFrameDialog: Class to manage a dialog opened in a frame
+      + WebMenu: Class to manage common code for web element matching a menu opened in web page
+        + SpotCKEditorMenu: Class to manage a menu used from a CKE Editor
+        + SpotItemsListMenu: Class to manage a menus relying on items list for accessing elements
+      + WebTextHover: Class to manage common code for web element matching a text hover opened in web page
+        + WebTextLinkHover: Class to manage any window opened as a simple link hover in a web page
+        + WebRichHover: Class to manage any window opened as a rich hover in a web page
     + SpotExpandableElement: Class to manage an expandable web element in a web page
     + SpotSelectableElement: Class to manage a selectable web element in a web page
+      + SpotAttributeSelectableElement: Class to manage a selectable web element in a web page using a specific attribute to tell whether the element is selected or not
+        + SpotCheckableElement: Class to manage a checkable web element (eg. typically a check-box) in a web page
     + SpotTreeNodeElement: Class to manage a node element in a tree element
     + WebCKEditorFramedElement: Class to handle a CKEditor web element located in an iframe
     + WebCKEditorSimpleElement: Class to handle a CKEditor web element in an Web page
     + WebContentArea: Class to manage a content area in a web page
     + WebSelectElement: Class to manage a 'select' web element
-            Window: any kind of window opened in the current page as:
-                Menu: any menu displayed in the web page
-                Text Hover: a specific popup while flying over a link as:
-                    Link Hover: a specifc popup with link inside while flying over a link as:
-                        Rich Hover: a specific popup with link and rich text inside while flying over a link
-                Dialog: a dialog open from the current browser page
-                    Framed Dialog: a dialog open inside a frame from the current browser page
-    Login: a login displayed to enter user credentials
 
 This encapsulation hides Selenium framework complexity, bugs, possible future changes, etc. to sub-levels making them nearly independent from it.
 
-Note that the WebDriver interface is wrapped by the browser (WebBrowser) which is specialized for each kind of supported browser: Firefox, InternetExplorer and Google Chrome.
-
-WebElement is wrapped by a specific web element (WebBrowserElement) object which makes automatic recovery when the wrapped element becomes stale.
+Notes:
+1. WebDriver interface implemented by **WebBrowser** class which is specialized for each kind of supported browser: Firefox, Google Chrome, Microsoft Edge and Safari
+1. WebElement interface is implemented by **WebBrowserElement** class which makes automatic recovery when the wrapped element becomes stale.
