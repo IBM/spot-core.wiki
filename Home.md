@@ -2,4 +2,4 @@ Welcome to the spot-core wiki!
 
 Selenium Page Object Testing (aka SPOT) is a framework dedicated to Web UI test automation. Based on Selenium and JUnit, it makes integration test scenarios more robust and reliable increasing the ROI of tests automation for test teams.
 
-[Introduction](../Introduction).
+[Introduction](wiki/Introduction).
