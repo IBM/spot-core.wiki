@@ -6,7 +6,7 @@ Here's the detail of this architecture:
 And this architecture for sample scenario implemented in this repository:
 ![SPOT Architecture Sample](https://github.com/IBM/spot-core/blob/master/SPOT%20Architecture%20Sample.png)
 
-# Core Layer
+# Core _layer_
 
 This level implements basic test objects relying on JUnit and Selenium frameworks and is defined in spot-core-fwk Maven project.
 
@@ -66,3 +66,50 @@ This encapsulation hides Selenium framework complexity, bugs, possible future ch
 Notes:
 1. WebDriver interface implemented by **WebBrowser** class which is specialized for each kind of supported browser: Firefox, Google Chrome, Microsoft Edge and Safari
 1. WebElement interface is implemented by **WebBrowserElement** class which makes automatic recovery when the wrapped element becomes stale.
+
+# Product _layers_
+
+The product layer is a specialization of Core for product tests and in our sample is defined in `spot-samples-pages` Maven project.
+ 
+## Application Web
+
+Its main goal is to refine web classes to any classes which might be used while running a test scenario against the tested application.
+
+Typically, we expect to have at this level one class per page (concrete classes in `ToolsQaAbstractPage` hierarchy), dialog (ToolsQaModalDialog),  or menu (ToolsQaGroupMenu) likely to be opened while testing the <b>ToolsQA</b> application.
+
+Each application page has specific API methods allowing users to access the corresponding specific page functionality.
+
+The sample scenario only uses a part of all existing Tools QA web pages, hence not all possible page classes are currently implemented at this framework level. The objective is to enrich this level while implementing new scenarios and then finally have the maximum of the application web page classes implemented at this level...
+ 
+## Application Scenario
+
+This framework level does not specialize scenario objects
+ 
+## Application Data/Config
+
+Configuration objects are also refined at this framework level, typically to access information needed while running tests against <b>ToolsQA</b> application:
+
+    SpotSampleTimeouts: Timeouts used while running a sample scenario
+    ToolsQaTopology: Class to manage the Topology for <b>ToolsQA</b> pages
+
+ 
+# Scenarios
+
+This level is the concrete level for any scenario.
+
+## ToolsQa samples scenarios
+
+This scenario has been implemented to demo the framework usefulness while writing new test scenarios. It's defined in `spot-samples-scenarios`Maven project.
+
+It defines a basic scenario skeleton (SampleToolsQaScenario) with 2 steps and its associated classes:
+
+    the runner (SampleToolsQaScenarioRunner) to initialize the execution
+    the step runner (SampleToolsQaScenarioStepRunner) to initialize the execution in case of a single step test class run
+    the execution (SampleToolsQaScenarioExecution) to initialize the specific scenario data object
+    the data (SampleToolsQaScenarioData) to initialize scenario specific data
+    the step (SampleToolsQaScenarioStep) to access easily to scenario data and also improve page loading by using the scenario data
+
+The two steps are also implemented with their specific tests:
+- SampleToolsQaStep00_TextBox: Test the <b>Text Box</b> elements in <b>Elements/<b> group of <b>ToolsQA</b> site.
+- SampleToolsQaStep01_Dialog: Test the <b>Modal Dialogs</b> elements in <b>Alerts, Frame & Windows/<b> group of <b>ToolsQA</b> site.
+
