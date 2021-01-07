@@ -24,11 +24,11 @@ Scenario execution is controlled by a specific object (`ScenarioExecution`) to a
 Scenario data is controlled by a specific object (`ScenarioData`) to allow user to specify any typical data to be used during the scenario execution. Of course, at this abstract level, no specific data is defined.
 
 Configuration objects are introduced at this level to allow scenario to have easy access to configuration basic information as:
-
-    Browser: information about browser used for the test (kind, profile, executable, etc.)
-    Timeouts: timeouts for basic operations (e.g. default, open/close page/dialog, short operation, etc.)
-    Topology: list of applications and servers implied during the test
-    User: user connected to the page/application
+    
+- Browser: information about browser used for the test (kind, profile, executable, etc.)
+- Timeouts: timeouts for basic operations (e.g. default, open/close page/dialog, short operation, etc.)
+- Topology: list of applications and servers implied during the test
+- User: user connected to the page/application
 
 
 ## Web
@@ -64,13 +64,25 @@ The framework also provides a model which implements `WebDriver` and `WebElement
 This encapsulation hides Selenium framework complexity, bugs, possible future changes, etc. to sub-levels making them nearly independent from it.
 
 Notes:
-1. `WebDriver` interface is implemented by `WebBrowser` class which is specialized for each kind of supported browsers: Firefox, Google Chrome, Microsoft Edge and Safari
+1. `WebDriver` interface is implemented by `WebBrowser` class which is specialized for each kind of supported browsers: Firefox, Google Chrome, Microsoft Edge and Safari.
 1. `WebElement` interface is implemented by `WebBrowserElement` class which makes automatic recovery when the wrapped element becomes stale.
 
 # Product _layers_
 
 The product layer is a specialization of Core for product tests and in our sample is defined in `spot-samples-pages` Maven project.
+
+## Application Scenario
+
+This framework level does not specialize scenario objects.
  
+## Application Data/Config
+
+Configuration objects are also refined at this framework level, typically to access information needed while running tests against <b>ToolsQA</b> application:
+- `SpotSampleTimeouts`: Timeouts used while running a sample scenario
+- `ToolsQaTopology`: Class to manage the Topology for **ToolsQA** pages
+
+
+  
 ## Application Web
 
 Its main goal is to refine web classes to any classes which might be used while running a test scenario against the tested application.
@@ -81,18 +93,7 @@ Each application page has specific API methods allowing users to access the corr
 
 The sample scenario only uses a part of all existing Tools QA web pages, hence not all possible page classes are currently implemented at this framework level. The objective is to enrich this level while implementing new scenarios and then finally have the maximum of the application web page classes implemented at this level...
  
-## Application Scenario
 
-This framework level does not specialize scenario objects
- 
-## Application Data/Config
-
-Configuration objects are also refined at this framework level, typically to access information needed while running tests against <b>ToolsQA</b> application:
-
-    `SpotSampleTimeouts`: Timeouts used while running a sample scenario
-    `ToolsQaTopology`: Class to manage the Topology for <b>ToolsQA</b> pages
-
- 
 # Scenarios _layer_
 
 This level is the concrete level for any scenario.
@@ -102,12 +103,11 @@ This level is the concrete level for any scenario.
 This scenario has been implemented to demo the framework usefulness while writing new test scenarios. It's defined in `spot-samples-scenarios` Maven project.
 
 It defines a basic scenario skeleton (`SampleToolsQaScenario`) with 2 steps and its associated classes:
-
-    the runner (`SampleToolsQaScenarioRunner`) to initialize the execution
-    the step runner (`SampleToolsQaScenarioStepRunner`) to initialize the execution in case of a single step test class run
-    the execution (`SampleToolsQaScenarioExecution`) to initialize the specific scenario data object
-    the data (`SampleToolsQaScenarioData`) to initialize scenario specific data
-    the step (`SampleToolsQaScenarioStep`) to access easily to scenario data and also improve page loading by using the scenario data
+- the runner (`SampleToolsQaScenarioRunner`) to initialize the execution
+- the step runner (`SampleToolsQaScenarioStepRunner`) to initialize the execution in case of a single step test class run
+- the execution (`SampleToolsQaScenarioExecution`) to initialize the specific scenario data object
+- the data (`SampleToolsQaScenarioData`) to initialize scenario specific data
+- the step (`SampleToolsQaScenarioStep`) to access easily to scenario data and also improve page loading by using the scenario data
 
 The two steps are also implemented with their specific tests:
 - `SampleToolsQaStep00_TextBox`: Test the <b>Text Box</b> elements in <b>Elements/<b> group of <b>ToolsQA</b> site.
