@@ -44,7 +44,7 @@ To import them you'll need to:
    1. Click `Finish`
 1. Click `Finish` to close the Import dialog
 
-Note:
+Notes:
 * After the import, if you switch to Java perspective, you should not have any compiler error. SPOT code is ready to read and use...
 * If you want to use Working Sets, in `Package Explorer`, click on the `View Menu` icon (the one with 3 bullets) and select `Top Level Elements > Working Sets`.
   The `Configure Working Sets` dialog should be automatically opened, then select all working sets and click Finish
@@ -73,9 +73,9 @@ https://ftp.mozilla.org/pub/firefox/releases/. But be aware that SPOT is now onl
 
 Then you need to tell spot where the driver or executable for your browser is located.
 For that:
-1. Go to spot-samples-scenarios root project 
-2. Expand  to params > browsers folder
-3. Depending on browser you want to test, modify the `browserPath` property with the path on your local machine installation in the corresponding browser properties file
+1. Go to `spot-samples-scenarios` root project 
+2. Expand to `params > browsers` folder
+3. Depending on the browser you want to test, modify the `browserPath` property with the path on your local machine installation in the corresponding browser properties file
 
 ## Eclipse
 We strongly advise to use a predefined launch configuration which exists for your scenario.
@@ -90,7 +90,7 @@ _**To Be Done...**_
 Similarly as scenarios would be executed in build pipelines, it's possible to run scenario from a command line.
 Using same **Sample Tools QA** scenario here are steps to perform such run:
 1. Open a command or terminal window
-1. Set necessary home environment variables JAVA_HOME and MAVEN_HOME to match your local installation
-1. If you're using firefox, set necessary driver environment variable GECKO_DRIVER to match your local installation
+1. Set necessary home environment variables `JAVA_HOME` and `MAVEN_HOME` to match your local installation
+1. If you're using firefox, set necessary driver environment variable `GECKO_DRIVER` to match your local installation
 1. Change directory to scenario project root (for the example: `<PATH of your spot git repo>/spot-core/spot-samples-scenarios`)
 1. Execute following Maven command: `mvn test -Dbrowser=chrome -Dscenario_identifier=SampleToolsQa`
