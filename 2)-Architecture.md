@@ -25,10 +25,10 @@ Scenario data is controlled by a specific object (`ScenarioData`) to allow user 
 
 Configuration objects are introduced at this level to allow scenario to have easy access to configuration basic information as:
     
-- Browser: information about browser used for the test (kind, profile, executable, etc.)
-- Timeouts: timeouts for basic operations (e.g. default, open/close page/dialog, short operation, etc.)
-- Topology: list of applications and servers implied during the test
-- User: user connected to the page/application
+- `Browser`: information about browser used for the test (kind, profile, executable, etc.)
+- `Timeouts`: timeouts for basic operations (e.g. default, open/close page/dialog, short operation, etc.)
+- `Topology`: list of applications and servers implied during the test
+- `User`: user connected to the page/application
 
 
 ## Web
@@ -106,7 +106,7 @@ It defines a basic scenario skeleton (`SampleToolsQaScenario`) with 2 steps and 
 - the runner (`SampleToolsQaScenarioRunner`) to initialize the execution
 - the step runner (`SampleToolsQaScenarioStepRunner`) to initialize the execution in case of a single step test class run
 - the execution (`SampleToolsQaScenarioExecution`) to initialize the specific scenario data object
-- the data (`SampleToolsQaScenarioData`) to initialize scenario specific data
+- the data (`SampleToolsQaScenarioData`) to define scenario specific data
 - the step (`SampleToolsQaScenarioStep`) to access easily to scenario data and also improve page loading by using the scenario data
 
 The two steps are also implemented with their specific tests:
