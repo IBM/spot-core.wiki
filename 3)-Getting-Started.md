@@ -13,7 +13,7 @@ To load framework sources, you'll need to connect to current Git repository  htt
 + Open Git perspective
 + Clone the repository using the Clone with SSH link got from Code button on Code tab
   + Open the Clone Git Repository dialog by clicking on the Clone a Git Repository... button
-  + Copy the repository copied link (git@github.com:IBM/spot-core.git) in the URI field of Clone Git Repository dialog
+  + Paste the repository copied link (git@github.com:IBM/spot-core.git) in the URI field of Clone Git Repository dialog
   + Click on Next
   + Keep all or only branches you want to have in your local git repository
   + Click on Next
