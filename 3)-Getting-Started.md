@@ -11,14 +11,14 @@ Following steps describe setup for an Eclipse 2020-12 version but it would be si
 ### Connect your workspace to the repository
 To load framework sources, you'll need to connect to current Git repository  https://github.com/IBM/spot-core where the code is managed:
 + Open Git perspective
-+ Clone the repository using the Clone with SSH link got from Code button on Code tab
-  + Open the Clone Git Repository dialog by clicking on the Clone a Git Repository... button
-  + Paste the repository copied link (git@github.com:IBM/spot-core.git) in the URI field of Clone Git Repository dialog
-  + Click on Next
++ Clone the repository using the `Clone with SSH` link got from Code button on Code tab
+  + Open the `Clone Git Repository` dialog by clicking on the `Clone a Git Repository...` button
+  + Paste the repository copied link (_git@github.com:IBM/spot-core.git_) in the `URI` field of `Clone Git Repository` dialog
+  + Click on `Next`
   + Keep all or only branches you want to have in your local git repository
-  + Click on Next
+  + Click on `Next`
   + Enter your destination directory (might be default or a specific folder where you want to put your cloned repositories, e.g. D:\SPOT\git\spot-core)
-  + Click on Finish
+  + Click on `Finish`
        
 ### Import Projects
 Now that you're connected to the repository, you just have to import projects into your workspace.<br>
@@ -28,26 +28,26 @@ Please note that using Working Sets is not required but strongly recommended to 
 #### root project
 The root project is interesting to have access to files which are not part of Java project as documentation. It also holds the general pom.xml allowing the compilation (and potentially build) of all projects in one shot.
 To import it you'll need to:
-1. Click on Import projects... item which opens the **Imports Projects from File System or Archives** dialog.
+1. Click on `Import projects...` item which opens the `Imports Projects from File System or Archives` dialog.
 1. Deselect All projects
-1. Select only spot-core project
-1. Click Finish 
+1. Select only `spot-core` project
+1. Click `Finish `
 
 #### maven projects
-These are all Maven java projects defined for the core of SPOT. It has one project for the core itself and two additional projects for a sample of the framework usage.
+These are all Maven Java projects defined for the core of SPOT. It has one project for the core itself and two additional projects for a sample of the framework usage.
 To import them you'll need to:
-1. Click on Import projects... 
-1. In Working Sets section
-   1. Click New to create a new Working Set to group all the spot page objects together
-   1. Select the Working Set type Java and click Next
-   1. Enter the Working Set Name spot-core (for example)
-   1. Click Finish
-1. Click Finish to close the Import dialog
+1. Click on `Import projects... `
+1. In `Working Sets` section
+   1. Click `New` to create a new Working Set to group all the spot page objects together
+   1. Select the Working Set type `Java` and click `Next`
+   1. Enter the Working Set Name `spot-core` (for example)
+   1. Click `Finish`
+1. Click `Finish` to close the Import dialog
 
 Note:
-After the import, if you switch to Java perspective, you should not have any compiler error. SPOT code is ready to read and use...
-If you want to use Working Sets, in Package Explorer, click on the View Menu icon (the one with 3 bullets) and select Top Level Elements > Working Sets
-The Configure Working Sets dialog should be automatically opened, then select all working sets and click Finish
+* After the import, if you switch to Java perspective, you should not have any compiler error. SPOT code is ready to read and use...
+* If you want to use Working Sets, in `Package Explorer`, click on the `View Menu` icon (the one with 3 bullets) and select `Top Level Elements > Working Sets`.
+  The `Configure Working Sets` dialog should be automatically opened, then select all working sets and click Finish
 
 
 
