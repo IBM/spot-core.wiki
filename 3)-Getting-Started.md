@@ -21,8 +21,8 @@ To load framework sources, you'll need to connect to current Git repository  htt
   + Click on Finish
        
 ### Import Projects
-Now that you're connected to the repositories, you just have to import projects into your workspace.
-For that, in the Git perspective, you need to follow instructions below
+Now that you're connected to the repository, you just have to import projects into your workspace.<br>
+For that, in the Git perspective, you need to follow instructions below.<br>
 Please note that using Working Sets is not required but strongly recommended to have a better synthetic view and categorization of all SPOT projects.
 
 #### root project
