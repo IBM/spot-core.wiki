@@ -21,7 +21,7 @@ Scenario execution is controlled by a specific object (`ScenarioExecution`) to a
 
 ## Data/Config
 
-Scenario data is controlled by a specific object (`ScenarioData`) to allow user to specify any typical data to be used during the scenario execution. of course, at this abstract level, no specific data is defined.
+Scenario data is controlled by a specific object (`ScenarioData`) to allow user to specify any typical data to be used during the scenario execution. Of course, at this abstract level, no specific data is defined.
 
 Configuration objects are introduced at this level to allow scenario to have easy access to configuration basic information as:
 
@@ -47,7 +47,7 @@ The framework also provides a model which implements `WebDriver` and `WebElement
         + `SpotAbstractFrameDialog`: Class to manage a dialog opened in a frame
       + `WebMenu`: Class to manage common code for web element matching a menu opened in web page
         + `SpotCKEditorMenu`: Class to manage a menu used from a CKE Editor
-        + `SpotItemsListMenu`: Class to manage a menus relying on items list for accessing elements
+        + `SpotItemsListMenu`: Class to manage a menu relying on items list for accessing elements
       + `WebTextHover`: Class to manage common code for web element matching a text hover opened in web page
         + `WebTextLinkHover`: Class to manage any window opened as a simple link hover in a web page
         + `WebRichHover`: Class to manage any window opened as a rich hover in a web page
@@ -64,7 +64,7 @@ The framework also provides a model which implements `WebDriver` and `WebElement
 This encapsulation hides Selenium framework complexity, bugs, possible future changes, etc. to sub-levels making them nearly independent from it.
 
 Notes:
-1. `WebDriver` interface implemented by `WebBrowse` class which is specialized for each kind of supported browser: Firefox, Google Chrome, Microsoft Edge and Safari
+1. `WebDriver` interface is implemented by `WebBrowser` class which is specialized for each kind of supported browsers: Firefox, Google Chrome, Microsoft Edge and Safari
 1. `WebElement` interface is implemented by `WebBrowserElement` class which makes automatic recovery when the wrapped element becomes stale.
 
 # Product _layers_
