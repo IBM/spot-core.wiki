@@ -61,6 +61,6 @@ Here is the list of these properties:
 
 # Using/Changing the Properties
 
-If an argument value needs to be changed from the default, that can be done either by adding this argument value in a specific properties file and make the launch configuration pointing to this file using the paramFilePath argument (e.g. -DparamFilePath=params/scenario/bvt.properties) or by adding this new argument value directly in the launch configuration (e.g. -DfirstTest=3).
+If an argument value needs to be changed from the default, that can be done either by adding this argument value in a specific properties file and make the launch configuration pointing to this file using the **paramFilePath** argument (e.g. `-DparamFilePath=params/scenario/bvt.properties`) or by adding this new argument value directly in the launch configuration (e.g. `-DfirstTest=3`).
 
 If an argument is present both in an arguments file and in the launch configuration, it is the value defined in the launch configuration that will be used. So, launch configuration takes precedence over properties files.
