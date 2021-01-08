@@ -9,5 +9,3 @@ Here are wiki pages one can read to explore the framework documentation:
 1. [Code Guidelines](wiki/3\)-Code-Guidelines)
 1. [Getting Started](wiki/4\)-Getting-Started)
 1. [Scenario Properties](wiki/5\)-Scenario-Properties)
-
-[Video](https://github.com/IBM/spot-core/blob/master/doc/Automatic%20test%20rerun.mp4)
