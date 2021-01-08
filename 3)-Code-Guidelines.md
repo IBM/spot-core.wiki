@@ -18,8 +18,8 @@ By the way, when printing messages in the console, we **never** use `System.out`
 For debug purposes, we write in a debug log file (including all messages written in the console), using specific methods (`debugPrint*`) also implemented in `ScenarioUtils` class.
 
 # Javadoc
-All public and protected methods are listed with their javadoc title in the class javadoc. These public and protected methods all have method javadoc explaining what the method does in simple terms, giving examples if necessary. We ensure that all tags (@param, @throws and @return) are correct and specify whether null is a possible value or not. <br>
-Public enums also have javadoc comment explaining their role. Their values are also documented.
+All public and protected methods are listed with their javadoc title in the class javadoc. These public and protected methods all have method javadoc explaining what the method does in simple terms, giving examples if necessary. We ensure that all tags (@param, @throws and @return) are present and well explained. Param and return tags also specify whether null is a possible value or not.<br>
+Public enum also have javadoc comment explaining their role. Their values are also documented.
 
 # Methods 
 We use final for function parameters in order to avoid unexpected side effect on callers.<br>
