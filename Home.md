@@ -6,5 +6,6 @@ Here are wiki pages one can read to explore the framework documentation:
 
 1. [Introduction](wiki/1\)-Introduction)
 1. [Architecture](wiki/2\)-Architecture)
-1. [Getting Started](wiki/3\)-Getting-Started)
-1. [Code Guidelines](wiki/4\)-Code-Guidelines)
+1. [Code Guidelines](wiki/3\)-Code-Guidelines)
+1. [Getting Started](wiki/4\)-Getting-Started)
+
