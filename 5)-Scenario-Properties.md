@@ -3,7 +3,7 @@ This page describes the various properties used during a SPOT scenario execution
 # Introduction
 The setup for a scenario consists of specifying some properties that will be taken into account during scenario execution. Some properties are intrinsic to the test itself (e.g., web page open timeout, Selenium timeout, debug, etc.), others are specific to the tested applications (e.g., server URL, user registry, etc.), and others are typical to the scenario (e.g., created project name, created user name, etc.).
 
-Following sections generally describe properties available while running a SPOT scenario separated on meaningful sections. More details on listed properties can be found in a more readable format in the [Scenario Properties Excel](https://github.com/IBM/spot-core/blob/master/doc/ScenarioProperties.xlsx).
+Following sections generally describe properties available while running a SPOT scenario separated on meaningful sections. More details on listed properties can be found in a more readable format in the [Scenario Properties Excel](https://github.com/IBM/spot-core/raw/master/doc/ScenarioProperties.xlsx).
 
 # General 
 These properties set general behavior of framework during scenario execution.
