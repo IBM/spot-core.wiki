@@ -14,7 +14,7 @@ SPOT Core public methods are considered as API as they can be used by product la
 # Writing to the console
 Console writing must be very rare and should be reserved for scenario and tests start time, tests duration and tests global result (OK or KO). It is also reserved to dump stack trace in case of error allowing to find information easily when investigating tests errors.
 We also dump information in the console when the framework is applying a specific workaround or an unexpected event occurs while running a scenario. <br>
-By the way, when printing messages in the console, we **never** use `System.out` nor `System.err. Instead, we use `print*` method from `ScenarioUtils` class.<br>
+By the way, when printing messages in the console, we **never** use `System.out` nor `System.err`. Instead, we use `print*` method from `ScenarioUtils` class.<br>
 For debug purposes, we write in a debug log file (including all messages written in the console), using specific methods (`debugPrint*`) also implemented in `ScenarioUtils` class.
 
 # Javadoc
