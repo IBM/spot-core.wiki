@@ -17,8 +17,8 @@ Here is the list of these properties:
 - `print`: Flag telling the scenario to write information in the console or not
 
 ## Properties files location
-As there can be lot of properties used by a scenario, the framework offers a way to define them if several properties files with a simple mechanism to retrieve all the necessary files. Basically, SPOT needs to know the directory entry point to start to look for properties file and the list of files expected to be found from that starting directory. With these information SPOT opens all specified files to read properties they contain.<br>
-Nested file properties might be defined inside properties files in order to reduce the number of files used in `paramFilesPath` property.
+As there can be lot of properties used by a scenario, the framework offers a way to define them in several properties files with a simple mechanism to retrieve all the necessary files. Basically, SPOT needs to know the directory entry point to start to look for properties files and the list of files expected to be found from that starting directory. With these information SPOT opens all specified files to read properties they contain.<br>
+Nested properties files might be defined inside properties files in order to reduce the number of files used in `paramFilesPath` property.
 
 Here is the list of these properties:
 - `paramFilesDir`: The root path of the directory where properties file are put
