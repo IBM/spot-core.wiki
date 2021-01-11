@@ -43,20 +43,20 @@ Here is the list of these properties:
 - `browserPath`: The path to find the browser executable.
 - `browserProfile`: The path for the profile to be used.
 - `windowSize`: Specify the size of the window when opening the browser.
-- `selenium.snapshots.dir`: The directory path were snapshots (info, warning and error) will be put during the scenario execution.
+- `selenium.snapshots.dir`: The directory path where snapshots (info, warning and error) will be put during the scenario execution.
 
 ## Execution
-Finally there are also properties to control the scenario execution behavior. Controlling this execution allow easy restart and make the investigation and debugging of failures quite easy to manage.
+Finally there are also properties to control the scenario execution behavior. Controlling this execution allows quick restart and makes the investigation and debugging of failures quite easy to manage.
 
 Here is the list of these properties:
 - `firstStep`: Step from which the scenario run will start
 - `lastStep`: Step at which the scenario run will finish
 - `steps`: List of steps to run
-- `firstTest`: First step test from which the scenario run will start
-- `lastTest`: Step at which the scenario run will finish
-- `tests`: List of tests to run for the first executed step.
-- `stopOnFailure`: Flag telling the scenario to stop as soon as a test failure occurs.
-- `stopOnException`: Flag telling the scenario to stop as soon as an exception occurs in a test.
+- `firstTest`: Test of the first step from which the scenario run will start
+- `lastTest`: Test of the first step at which the scenario run will finish
+- `tests`: List of tests to run for the first executed step
+- `stopOnFailure`: Flag telling the scenario to stop as soon as a test failure occurs
+- `stopOnException`: Flag telling the scenario to stop as soon as an exception occurs in a test
 - `data.creation.behavior`: Possible strategies while encountering existing data during creation operation
 
 # Using/Changing the Properties
