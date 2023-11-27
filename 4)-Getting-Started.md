@@ -63,7 +63,7 @@ _**To Be Done...**_
 Before being able to run any scenario you need to install the browser and its driver with which you plan to run it and the corresponding driver.
 
 Here are links to get drivers for all supported browsers:
-- chrome: https://sites.google.com/a/chromium.org/chromedriver/downloads
+- chrome: https://googlechromelabs.github.io/chrome-for-testing/
 - firefox: https://github.com/mozilla/geckodriver/releases/tag/v0.33.0
 - edge: https://developer.microsoft.com/en-us/microsoft-edge/tools/webdriver/
 
