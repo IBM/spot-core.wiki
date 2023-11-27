@@ -75,7 +75,7 @@ Then you need to tell spot where the driver or executable for your browser is lo
 For that:
 1. Go to `spot-samples-scenarios` root project 
 2. Expand to `params > browsers` folder
-3. Depending on the browser you want to test, modify the `browserPath` property with the path on your local machine installation in the corresponding browser properties file
+3. Depending on the browser you want to test, modify the `browserPath` property with the path on your local machine installation in the corresponding browser properties file. If you're using firefox, modify also the `webdriver.gecko.driver` property with the geckodriver path on your local machine installation.
 
 ## Eclipse
 We strongly advise to use a predefined launch configuration which exists for your scenario.
@@ -91,6 +91,6 @@ Similarly as scenarios would be executed in build pipelines, it's possible to ru
 Using same **Sample Tools QA** scenario here are steps to perform such run:
 1. Open a command or terminal window
 1. Set necessary home environment variables `JAVA_HOME` and `MAVEN_HOME` to match your local installation
-1. If you're using firefox, set necessary driver environment variable `GECKO_DRIVER` to match your local installation
+1. Update the properties file, located in `spot-samples-scenarios\params > browsers` folder, depending on the browser you want to target to match your local installation
 1. Change directory to scenario project root (for the example: `<PATH of your spot git repo>/spot-core/spot-samples-scenarios`)
 1. Execute following Maven command: `mvn test -Dbrowser=chrome -Dscenario_identifier=SampleToolsQa`
